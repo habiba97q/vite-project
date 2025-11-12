@@ -5,9 +5,9 @@ const Building = () => {
   return (
     <>
     <div className='container'>
-        <div>
+        {/* <div>
            <img src={bild} alt="" />
-        </div>
+        </div> */}
     </div>
     
     
