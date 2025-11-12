@@ -38,9 +38,10 @@ const View = () => {
                  <div className="absolute inset-0 bg-[#26295d]/70 text-white flex flex-col justify-center items-center 
                   transform -translate-x-full group-hover:translate-x-0 
                   transition-all duration-500 ease-in-out ">
-    <h3 className="text-lg font-semibold">Workhub office Webflow</h3>
-    <p className="text-sm mt-1">Webflow Design</p>
-    <a href="#" className="text-yellow-400 text-sm mt-2">View project →</a>
+    <h3 className="text-lg font-semibold">Unisaas Website 
+Design</h3>
+    
+    <a href="#" className="text-yellow-400 text-sm mt-2">View portfolio →</a>
   </div>
                  </div>
                      

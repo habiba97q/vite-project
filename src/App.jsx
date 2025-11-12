@@ -7,6 +7,12 @@ import HowWork from './components/HowWork'
 import View from './components/View'
 import Features from './components/Features'
 import Asked from './components/Asked'
+import MySlider from './components/MySlider'
+import Building from './components/Building'
+
+
+
+
 function App() {
  
 
@@ -19,7 +25,9 @@ function App() {
       <HowWork/>
        <View/>
        <Features/>
+       <MySlider/>
        <Asked/>
+       <Building></Building>
     </>
   )
 }

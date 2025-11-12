@@ -126,7 +126,7 @@ const Asked = () => {
             <div className="flex items-center space-x-3">
               <span className="text-indigo-600 font-semibold">05</span>
               <span className="font-medium text-gray-800">
-                What is your class naming convention?
+                I have a bigger project. Can you handle it?
               </span>
             </div>
             <span className="text-gray-500 text-xl">
